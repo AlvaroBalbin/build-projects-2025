@@ -1,74 +1,47 @@
-# 🔗 Minimal URL Shortener
+# Minimal URL Shortener
 
-A beautifully simple Flask app that converts long URLs into short, clean links — with smooth animations, glassmorphism UI, and full client-side interactivity.
+A simple Flask application that converts long URLs into short, clean links with a responsive, interactive frontend.  
+Includes smooth animations, a glassmorphism UI, and fully client-side interactivity.
 
----
+## Features
 
-## ✨ Features
+- Built with Flask, HTML, and CSS (no external frameworks)  
+- Responsive, minimal UI with gradient backgrounds and subtle animations  
+- Animated logo, buttons, and transitions for a polished user experience  
+- Instant short link generation and redirection
 
-- 🔥 Built with Flask, HTML & CSS (no frameworks)
-- 🎨 Clean, responsive UI with blurred card & gradient background
-- 🌀 Animated logo, buttons, and transitions
-- 🚀 Instant short link generation and redirection
+## Demo
 
----
-
-## 📸 Demo
-
-Paste a long URL...
+Paste a long URL:
 
 ![Form](./screenshots/index-form.png)
 
-Get a short, clickable link back...
+Get a short, clickable link back:
 
 ![Result](./screenshots/short-result.png)
 
----
-
-## 🗂 Project Structure
-
-```
-02-url-shortener-python/
-├── app.py
-├── README.md
-├── templates/
-│   ├── index.html
-│   └── result.html
-├── static/
-│   └── style.css
-├── screenshots/
-│   ├── index-form.png
-│   └── short-result.png
-```
-
----
-
-## 🧪 Run Locally
+## Run Locally
 
 ```bash
 pip install flask
-cd (into correct directory)
+cd 02-url-shortener-python
 python app.py
 ```
 
-Then visit:  
+Then open your browser and go to:  
 `http://localhost:5000`
 
----
+## Hosting Options
 
-## 🌍 Hosting Options
+This app can be easily deployed using:
 
-This app works great with:
+- Replit (live preview and quick CSS editing)  
+- Render (free hosting with optional custom domain)  
+- Localhost (for local development and testing)
 
-- ✅ [Replit](https://replit.com) (live preview, easy CSS edits)
-- ✅ [Render](https://render.com) (free hosting + custom domain)
-- ✅ Localhost (for development)
+## Author
 
----
+Developed by **Alvaro B.**  
+All backend logic, Flask routes, HTML structure, and shortener functionality were built from scratch.  
+UI styling and animation details were refined with AI-assisted design input, while the core functionality remains fully original.
 
-## 👤 Author
-
-Everything in this project — backend logic, Flask routes, HTML, routing and shortener logic — was built from scratch by **Alvaro B.**  
-The UI design and animations were custom, with styling suggestions assisted by an LLM. Core functionality is fully original.
-
----
