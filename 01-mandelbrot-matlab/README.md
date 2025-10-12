@@ -1,62 +1,49 @@
-# 🌀 Mandelbrot Set Visualizer (MATLAB)
+# Mandelbrot Set Visualizer (MATLAB)
 
 This MATLAB project generates and plots the **Mandelbrot Set** by iterating over a grid of complex numbers and checking for divergence using a custom function.
 
-> 🧠 _"This code creates a step function which then loops through all possible c values and uses the function `mandelbrot_check` to verify whether the c value diverges to infinity or not. Lastly we confirm it within the maximum iterations and plot it."_  
+> "This code creates a step function which then loops through all possible c values and uses the function `mandelbrot_check` to verify whether the c value diverges to infinity or not. Lastly we confirm it within the maximum iterations and plot it."  
 > — ab4647
 
----
+## Features
 
-## ✨ Features
-- Grid-based real & imaginary axis sweep  
+- Grid-based sweep of the real and imaginary axes  
 - 500-iteration check for set membership  
-- Plots all non-divergent points in blue on a complex plane  
-- Fully annotated with personal comments and logic reasoning
+- Plots all non-divergent points in blue on the complex plane  
+- Fully annotated with personal comments and logic explanations
 
----
-
-## 🖼️ Output Example
+## Output Example
 
 ![Mandelbrot Plot](screenshot.png)  
-<sub>Generated using `stepM = 0.01` and a 500-iteration cutoff</sub>
+Generated using `stepM = 0.01` and a 500-iteration cutoff
 
----
-
-## 🚀 How It Works
+## How It Works
 
 1. **Grid Construction**  
-   Real values from -2 to 1, imaginary from -1 to 1, in 0.01 steps.
+   Real values range from -2 to 1, imaginary values from -1 to 1, with a step size of 0.01.
 
 2. **Mandelbrot Check Function**  
-   For each `c = Re + Im*i`, apply `z = z^2 + c` up to 500 times.
+   For each complex number `c = Re + Im*i`, apply the recurrence `z = z^2 + c` up to 500 iterations.
 
 3. **Plotting**  
-   If `z` doesn’t escape (magnitude stays under 2), the point is considered in the set and plotted with `plot()`.
+   Points for which `|z|` remains below 2 are considered part of the Mandelbrot set and plotted using `plot()`.
 
----
+## Key Learnings
 
-## 🧠 Key Learnings
+- Strengthened understanding of complex numbers and iterative stability  
+- Hands-on experience with MATLAB loops and plotting  
+- Improved algorithmic thinking through divergence detection
 
-- Improved understanding of complex numbers & iteration stability  
-- Hands-on practice with MATLAB graphics and loops  
-- Reinforced logic structuring and algorithmic filtering (divergence detection)
+## How to Run
 
----
+1. Open `mandelbrot.m` in MATLAB.  
+2. Click **Run**.  
+3. Adjust `stepM` and `maxIterations` for higher detail or faster performance.
 
-## 🛠️ How to Run
+## Files Included
 
-1. Open `mandelbrot.m` in MATLAB.
-2. Hit **Run**.
-3. Adjust `stepM` and `maxIterations` if you want higher fidelity or faster computation.
-
----
-
-## 📁 Files Included
-
-- `mandelbrot.m` – Main script with full logic and personal comments
-- `screenshot.png` – Output visualization
-- `README.md` – You’re here
-
----
+- `mandelbrot.m` – Main MATLAB script with full logic and comments  
+- `screenshot.png` – Example output visualization  
+- `README.md` – Project documentation
 
 Made with focus, caffeine, and MATLAB R2024b.
