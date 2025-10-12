@@ -31,6 +31,7 @@ This script helped me understand how to build simple, functional automation in G
 go run url_check.go
 ```
 ## Example Output
+
 https://google.com is UP
 https://thissitedoesnotexist.com is DOWN: dial tcp ...
 
