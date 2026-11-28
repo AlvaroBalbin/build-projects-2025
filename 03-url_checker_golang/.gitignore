@@ -1,0 +1,6 @@
+# Ignore locally created executable files
+*.exe
+*.out
+
+# my custom settings are for myself :)
+.vscode/
